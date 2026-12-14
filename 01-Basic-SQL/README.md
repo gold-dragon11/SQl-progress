@@ -7,7 +7,7 @@ SELECT salary, year, job_title
 FROM salaries
 WHERE year = 2023
 AND job_title = 'ML Engineer'
-ORDER BY salaries ASC
+ORDER BY salary ASC
 ;
 ```
 Результат:
